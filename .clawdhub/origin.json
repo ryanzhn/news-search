@@ -1,0 +1,10 @@
+{
+  "slug": "news-search",
+  "name": "News Search",
+  "description": "Search news from multiple sources (Twitter, RSS, Web)",
+  "version": "1.0.0",
+  "author": "Ryan",
+  "repository": "github.com:YOUR_USERNAME/news-search",
+  "keywords": ["news", "twitter", "rss", "search", "finance"],
+  "categories": ["research", "finance"]
+}
